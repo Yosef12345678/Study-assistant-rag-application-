@@ -30,13 +30,9 @@ Thumbs.db
 chroma_db/
 *.db
 
-# Generated files
-*.pdf
-*.log
-
-# Large data
-data/*.pdf
-data/*.txt
+# Generated files at root level only
+/*.pdf
+/*.log
 
 # Local config (never commit)
 .claude/settings.local.json
