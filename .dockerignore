@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database / Vector store (use Docker volume instead)
+chroma_db/
+*.db
+
+# Generated files
+*.pdf
+*.log
+
+# Flutter (not needed in backend container)
+maritime_lecturer/
+
+# Documentation
+*.md
+*.pdf
+!requirements.txt
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
