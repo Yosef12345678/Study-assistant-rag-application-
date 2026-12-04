@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+.env
+
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+*.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database / Vector store
+chroma_db/
+*.db
+
+# Generated files
+*.pdf
+*.log
+
+# Large data
+data/*.pdf
+data/*.txt
+
+# Local config (never commit)
+.claude/settings.local.json
